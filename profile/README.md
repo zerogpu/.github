@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h1 align="center">ZeroGPU</h1>
+<h1 align="center">Herogpu (Formerly ZeroGPU)</h1>
 
 <p align="center">
   <strong>Distributed AI inference for geo-aware edge compute.</strong><br/>
