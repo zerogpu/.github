@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/zerogpu-sdk.gif" alt="ZeroGPU platform — Get Started, project and API keys, and multi-language request snippets" width="720"/>
+  <img src="./assets/herogpu-platform.gif" alt="herogpu platform: dashboard with API key snippets, model catalog, and a first API call run from Getting Started" width="720"/>
 </p>
 
 ---
