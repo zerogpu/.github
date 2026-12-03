@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/zerogpu-sdk.gif" alt="ZeroGPU platform — Get Started, project and API keys, and multi-language request snippets" width="720"/>
+  <img src="./assets/herogpu-platform.gif" alt="herogpu platform: dashboard with API key snippets, model catalog, and a first API call run from Getting Started" width="720"/>
 </p>
 
 ---
@@ -63,7 +63,7 @@
 
 ```bash
 curl https://api.herogpu.com/v1/responses \
-  -H "x-api-key: $ZEROGPU_API_KEY" \
+  -H "x-api-key: $HEROGPU_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
     "model": "llama-3.1-8b-instruct-fast",
@@ -71,7 +71,7 @@ curl https://api.herogpu.com/v1/responses \
   }'
 ```
 
-Set `ZEROGPU_API_KEY` the same way you do in the platform dashboard snippets. Full authentication, models, and error semantics live in **[docs.herogpu.com](https://docs.herogpu.com)**.
+Set `HEROGPU_API_KEY` the same way you do in the platform dashboard snippets. Full authentication, models, and error semantics live in **[docs.herogpu.com](https://docs.herogpu.com)**.
 
 ---
 
