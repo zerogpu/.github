@@ -10,7 +10,7 @@
 <h1 align="center">Herogpu (formerly ZeroGPU)</h1>
 
 <p align="center">
-  <strong>Distributed AI inference for geo-aware edge compute.</strong><br/>
+  <strong>Save on AI inference by day, Earn from idle compute by night</strong><br/>
   Run production workloads with lower cost and lower latency — horizontal scale across edge devices, one familiar API surface.
 </p>
 
